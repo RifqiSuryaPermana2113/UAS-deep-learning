@@ -1,0 +1,9 @@
+git add data_gabungan_81baris.csv
+git add data_rata_rata_27wilayah.csv
+git add hasil_k_matriks_pembanding.csv
+git hasil_k_matriks_utama.csv
+git hasil_klaster_pembanding.csv
+git hasil_klaster_tanpa_outlier.csv
+git hasil_klaster_utama.csv
+git hasil_uji_kestabilan.csv
+git info_skala_minmax.csv
